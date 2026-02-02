@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Untitled Stream Clone</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet"> <!-- Tipografia similar ao workedby.com -->
+</head>
+<body>
+    <header>
+        <h1>Untitled Stream</h1>
+        <p>Compartilhe músicas anônimas. Inspire-se no minimalismo.</p>
+    </header>
+    
+    <main>
+        <section class="upload-section">
+            <h2>Envie sua Música</h2>
+            <input type="file" id="audioFile" accept="audio/*">
+            <button id="uploadBtn">Upload e Reproduzir</button>
+        </section>
+        
+        <section class="player-section">
+            <h2>Player</h2>
+            <audio id="audioPlayer" controls></audio>
+            <div class="track-info">
+                <p id="trackTitle">Nenhuma música carregada</p>
+            </div>
+        </section>
+        
+        <section class="grid-gallery">
+            <h2>Músicas Recentes</h2>
+            <div class="grid">
+                <!-- Exemplo de itens em grid, como no workedby.com -->
+                <div class="grid-item">
+                    <p>Faixa 1 - Artista Anônimo</p>
+                    <button class="play-btn">▶</button>
+                </div>
+                <div class="grid-item">
+                    <p>Faixa 2 - Artista Anônimo</p>
+                    <button class="play-btn">▶</button>
+                </div>
+                <!-- Adicione mais dinamicamente via JS ou backend -->
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <p>Inspirado em workedby.com e untitled.stream. Feito com simplicidade.</p>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
